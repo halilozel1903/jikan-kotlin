@@ -134,7 +134,7 @@ object Repositories {
         // Shares OkHttp with Coil. The client keeps the default limiter (3 per second, 60 per minute), shared by
         // every client in the process.
         engine = OkHttp.create()
-        userAgent = "jikan-kotlin-sample/1.0.0 (+https://github.com/halilozel1903/jikan-kotlin)"
+        userAgent = "jikan-kotlin-sample/1.1.0 (+https://github.com/halilozel1903/jikan-kotlin)"
         this.retries = retries
         rateLimitRetries = retries + 1
     }

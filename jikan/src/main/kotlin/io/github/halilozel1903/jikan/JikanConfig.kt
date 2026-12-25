@@ -33,7 +33,7 @@ public class JikanConfig internal constructor() {
     public var cache: JikanCache? = MemoryCache()
 
     /** Sent with every request. */
-    public var userAgent: String = "jikan-kotlin/1.0.0 (+https://github.com/halilozel1903/jikan-kotlin)"
+    public var userAgent: String = "jikan-kotlin/1.1.0 (+https://github.com/halilozel1903/jikan-kotlin)"
 
     /** Timeout of one request, in milliseconds. */
     public var requestTimeoutMillis: Long = 30_000
