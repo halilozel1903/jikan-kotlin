@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/halilozel1903/jikan-kotlin/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/jikan-kotlin/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/jikan-kotlin"><img src="https://jitpack.io/v/halilozel1903/jikan-kotlin.svg" alt="JitPack"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
+  <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
   <img src="https://img.shields.io/badge/Jikan%20API-v4-2E51A2" alt="Jikan API v4">
   <img src="https://img.shields.io/badge/Ktor-3.6-087CFA?logo=ktor&logoColor=white" alt="Ktor 3.6">
   <img src="https://img.shields.io/badge/Compose%20for%20TV-1.1-4285F4?logo=jetpackcompose&logoColor=white" alt="Compose for TV">
@@ -112,13 +112,13 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.jikan-kotlin:jikan:1.0.0")
+    implementation("com.github.halilozel1903.jikan-kotlin:jikan:1.1.0")
 
     // Optional: Compose for TV helpers (poster cards, score badges, genre chips, rails).
-    implementation("com.github.halilozel1903.jikan-kotlin:jikan-tv:1.0.0")
+    implementation("com.github.halilozel1903.jikan-kotlin:jikan-tv:1.1.0")
 
     // Optional: use OkHttp instead of Ktor's CIO engine.
-    implementation("io.ktor:ktor-client-okhttp:3.6.0")
+    implementation("io.ktor:ktor-client-okhttp:3.6.3")
 }
 ```
 
@@ -286,13 +286,24 @@ Jikan is a free, open source project run by volunteers. Stay inside its [rate li
 | `jikan-tv` | Compose for TV: poster cards with a focus scale, score badges, genre chips and rails. Published as `jikan-tv` |
 | `sample` | The Android TV anime browser, with screenshot scenes |
 
+## Requirements
+
+- Android with `minSdk` 24 or higher
+- `compileSdk` 37.1 or higher (Compose BOM 2026.12 asks for it)
+- For the pure Kotlin module: any JVM or Android project on Java 17
+- To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
+
 ## Tech stack
 
-Kotlin 2.4 · Ktor 3.6 (CIO, OkHttp) · kotlinx.serialization · kotlinx.coroutines · AGP 9.4 with built-in Kotlin · Gradle 9.6 · Jetpack Compose (BOM 2026.09) · Compose for TV (tv-material 1.1) · Coil 3 (sample) · GitHub Actions with an Android TV emulator
+Kotlin 2.5 · Ktor 3.6 (CIO, OkHttp) · kotlinx.serialization · kotlinx.coroutines · AGP 9.5 with built-in Kotlin · Gradle 9.9 · Jetpack Compose (BOM 2026.12) · Compose for TV (tv-material 1.1) · Coil 3 (sample) · GitHub Actions with an Android TV emulator
 
 ## Legal
 
 Data comes from [Jikan](https://jikan.moe), the unofficial MyAnimeList API. This project is not affiliated with or endorsed by Jikan or MyAnimeList. MyAnimeList is a trademark of its owner. Anime titles, synopses and images returned by the API belong to their respective owners. This repository does not include anime artwork.
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `./gradlew test` before opening a PR.
 
 ## License
 
